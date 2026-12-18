@@ -3,7 +3,8 @@
 <p align="center"><img src="https://komarev.com/ghpvc/?username=GabrielMA0&style=flat-square&color=blue" alt=""></p>
 
 - 📖 Graduate in Systems Analysis and Development from [Uninove](https://www.uninove.br)
-- 🏙️ I live in São Paulo/SP – Brazil
+- 🎓 Currently pursuing a postgraduate degree in Full Stack Development at [FIAP](https://postech.fiap.com.br/curso/full-stack-development/)
+- 🏙️ Based in São Paulo/SP, Brazil.
   
   ##
 
@@ -15,9 +16,9 @@
   <img align="center" alt="ICON-Sass" title="SASS" height="40" width="40" src="https://cdn-icons-png.flaticon.com/512/5968/5968358.png" />
   <img align="center" alt="ICON-Bootstrap" title="Bootstrap" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original-wordmark.svg" />
   <img align="center" alt="ICON-Styled-component" title="Styled-component" height="40" width="40" src="https://miro.medium.com/v2/resize:fit:720/format:webp/1*N0XV3gco7Ed4brMoxwdjVg.png" />
-  <img align="center" alt="ICON-Tailwind" title="Tailwind" height="40" width="40" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Tailwind_CSS_Logo.svg/2560px-Tailwind_CSS_Logo.svg.png"/>
+  <img align="center" alt="ICON-Tailwind" title="Tailwind" height="40" width="40" src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Tailwind_CSS_Logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original">
   <img align="center" alt="ICON-Javascript" title="Javascript" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="ICON-Typescript" title="Typescript" height="40" width="40" src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Typescript_logo_2020.svg/512px-Typescript_logo_2020.svg.png">
+  <img align="center" alt="ICON-Typescript" title="Typescript" height="40" width="40" src="https://github.com/user-attachments/assets/5c1d53b9-8382-4833-9e16-3fc604fe24a3">
   <img align="center" alt="ICON-Nodejs" title="Nodejs" height="40" width="40" src="https://img.icons8.com/?size=256&id=54087&format=png">
   <img align="center" alt="ICON-VUE" title="Vue" height="30" width="30"src="https://upload.wikimedia.org/wikipedia/commons/9/95/Vue.js_Logo_2.svg" />
   <img align="center" alt="ICON-REACT" title="React" height="30" width="40"src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original-wordmark.svg" />
